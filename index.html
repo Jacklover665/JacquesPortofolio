@@ -6,8 +6,12 @@
     <title>Portfolio | Ingénierie Génie Civil</title>
     <meta
       name="description"
-      content="Portfolio d’un ingénieur spécialisé en génie civil, bâtiments et travaux publics."
+      content="Portfolio d’AMENOUGLO Koffi Jacques, en licence professionnelle de génie civil à Lomé."
     />
+    <meta property="og:title" content="Portfolio | Ingénierie Génie Civil" />
+    <meta property="og:description" content="Parcours, chantiers et rendus d’AMENOUGLO Koffi Jacques." />
+    <meta property="og:image" content="images/pf2.jpeg" />
+    <meta property="og:type" content="website" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -18,10 +22,16 @@
   </head>
   <body>
     <a href="#main" class="skip-link">Passer au contenu</a>
-    <header class="hero" id="home">
+    <header class="hero home-hero" id="home">
+      <div class="top-bar container">
+        <a href="designer-vibe-codeur.html" class="theme-link">
+          <span class="theme-switch" aria-hidden="true"></span>
+          <span>Portfolio codeur</span>
+        </a>
+      </div>
       <nav class="nav container" aria-label="Navigation principale">
         <a href="#home" class="logo">
-          <span class="logo-main">CIVIL ENGENNERING</span>
+          <span class="logo-main">CIVIL ENGINEERING</span>
           <span class="logo-sub">MY WORK MY FUTURE</span>
         </a>
         <div class="nav-links">
@@ -66,7 +76,6 @@
             <p class="countdown-label">Formation 2025-2028 — années restantes</p>
             <p id="training-countdown" class="countdown-value">Calcul en cours...</p>
           </div>
-        </div>
       </div>
     </header>
 
@@ -106,7 +115,7 @@
         <div class="container">
           <div class="section-heading">
             <p class="eyebrow">Services</p>
-            <h2>Des solutions adaptées à chaque phase du projet</h2>
+            <h2>Compétences travaillées à chaque phase d’un projet</h2>
           </div>
           <div class="services-grid">
             <article class="service-card">
@@ -163,6 +172,20 @@
               <a href="project-cantine-dzrekpo.html" class="btn btn-secondary project-link">Voir les images du projet</a>
             </div>
           </article>
+
+          <article class="project-card">
+            <div class="project-image">
+              <img id="project3-photo" src="images/Projets/Projet 2027/Vue 1.png" alt="Rendu Twinmotion du projet 2027, façade et parvis" class="project-photo" />
+            </div>
+            <div class="project-content">
+              <h3>Projet 2027</h3>
+              <p>Projet de fin d’année 2026 : pavillon en bord de marina, façade en marbre, verre et bois.</p>
+              <p class="project-meta"><strong>Outils :</strong> Revit et Twinmotion 2018</p>
+              <p class="project-meta"><strong>Année :</strong> 2026</p>
+              <p>Conception architecturale dans Revit, puis mise en scène et rendus dans Twinmotion 2018, de jour comme de nuit.</p>
+              <a href="project-2027.html" class="btn btn-secondary project-link">Voir les rendus</a>
+            </div>
+          </article>
         </div>
 
         <div class="software-section">
@@ -176,7 +199,7 @@
               <strong>Archicad</strong>
             </div>
             <div class="software-item">
-              <img src="images/Logo/Autocad ].jfif" alt="Logo AutoCAD Architecture" class="software-icon" />
+              <img src="images/Logo/autocad.jfif" alt="Logo AutoCAD Architecture" class="software-icon" />
               <strong>AutoCAD Architecture</strong>
             </div>
             <div class="software-item">
@@ -199,6 +222,19 @@
               <img src="images/Logo/Adobe.jfif" alt="Logo Photoshop" class="software-icon" />
               <strong>Photoshop</strong>
             </div>
+            <div class="software-item">
+              <img src="images/Logo/revit.png" alt="Logo Revit" class="software-icon" />
+              <strong>Revit</strong>
+            </div>
+            <style>
+              .software-item:nth-child(7):hover .software-icon {
+                animation: pulse-revit 1s ease-in-out;
+              }
+              @keyframes pulse-revit {
+                0%, 100% { transform: scale(1); }
+                50% { transform: scale(1.1); }
+              }
+            </style>
             <div class="software-item">
               <span class="software-icon">💻</span>
               <strong>Autres logiciels</strong>

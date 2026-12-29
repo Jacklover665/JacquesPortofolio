@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fr" class="coder-page">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Designer et vibe codeur | AMENOUGLO Koffi Jacques</title>
+    <meta
+      name="description"
+      content="Portfolio de designer photo & vidéo et vibe codeur d’AMENOUGLO Koffi Jacques."
+    />
+    <meta name="theme-color" content="#0a0e14" />
+    <meta property="og:title" content="Designer et vibe codeur | AMENOUGLO Koffi Jacques" />
+    <meta property="og:description" content="Photo, vidéo et vibe coding : le portfolio d’AMENOUGLO Koffi Jacques." />
+    <meta property="og:image" content="images/pf2.jpeg" />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="coder.css" />
+  </head>
+  <body class="coder-body">
+    <a href="#main" class="skip-link">Passer au contenu</a>
+    <a href="index.html" class="c-switch-link">
+      <span class="c-switch" aria-hidden="true"></span>
+      <span>Génie civil</span>
+    </a>
+
+    <!-- ===== HERO ===== -->
+    <header class="c-wrap c-hero" id="top">
+      <p class="c-prompt"><span>$</span> whoami</p>
+      <img src="images/pf2.jpeg" alt="Photo de AMENOUGLO Koffi Jacques" class="c-photo" />
+      <h1 class="c-name">AMENOUGLO Koffi Jacques</h1>
+      <p class="c-role">Designer et vibe codeur</p>
+      <p class="c-typing" id="typing" aria-live="polite"></p>
+      <p class="c-scroll">↓ scroll pour explorer</p>
+    </header>
+
+    <main id="main" class="c-wrap">
+
+      <!-- ===== À PROPOS ===== -->
+      <section class="c-section c-reveal" id="about">
+        <h2 class="c-title">about.md</h2>
+        <p class="c-sub">Qui je suis, en quelques lignes.</p>
+        <div class="c-card">
+          <p>
+            Je travaille à la croisée du visuel et du code. J’aime raconter une idée avec une image,
+            une vidéo ou une interface claire, et la rendre vivante avec quelques lignes de code.
+          </p>
+          <p>
+            Mon fil conducteur : rendre les choses compréhensibles. Que ce soit une photo, un montage
+            ou une page web, je cherche la mise en valeur juste et le détail qui fait la différence.
+          </p>
+          <div class="c-tag-wrapper">
+            <span class="c-tag">Design Visuel</span>
+            <span class="c-tag">Photographie</span>
+            <span class="c-tag">Montage Vidéo</span>
+            <span class="c-tag">Vibe Coding</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== DESIGN PHOTO & VIDÉO ===== -->
+      <section class="c-section c-reveal" id="design">
+        <h2 class="c-title">design.media</h2>
+        <p class="c-sub">Photo, vidéo et rendus visuels.</p>
+        <div class="c-grid-2">
+          <div class="c-card">
+            <h3>📷 Photographie</h3>
+            <p>
+              Cadrage artistique, maîtrise de la lumière et retouche poussée pour sublimer chaque
+              sujet. Du portrait à la photo d'ambiance, je captures l'essence d'un moment.
+            </p>
+            <span class="c-tag">Cadrage</span>
+            <span class="c-tag">Lumière</span>
+            <span class="c-tag">Retouche</span>
+          </div>
+          <div class="c-card">
+            <h3>🎬 Vidéo</h3>
+            <p>
+              Montage dynamique et storytelling visuel pour donner vie à vos idées. Création de
+              contenus engageants qui racontent une histoire claire et percutante.
+            </p>
+            <span class="c-tag">Montage</span>
+            <span class="c-tag">Storytelling</span>
+          </div>
+          <div class="c-card">
+            <h3>🖥️ Rendus visuels</h3>
+            <p>
+              Visualisation 3D et mise en scène d'espaces architecturaux avec Twinmotion et Revit
+              pour rendre vos projets compréhensibles et impressionnants.
+            </p>
+            <span class="c-tag">Twinmotion</span>
+            <span class="c-tag">Revit</span>
+          </div>
+          <div class="c-card">
+            <h3>🖌️ Retouche</h3>
+            <p>
+              Traitement d'images et composition graphique avancée. Subtilité des couleurs,
+              élimination d'éléments indésirables et création d'effets visuels uniques.
+            </p>
+            <span class="c-tag">Photoshop</span>
+            <span class="c-tag">Composition</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== VIBE CODING ===== -->
+      <section class="c-section c-reveal" id="code">
+        <h2 class="c-title">vibe_coding.js</h2>
+        <p class="c-sub">Je code en “vibe coding” : je décris l’intention, je guide un assistant IA, puis je vérifie et j’ajuste.</p>
+        <div class="c-card">
+          <h3>Mon approche</h3>
+          <p>Je pars d’une idée claire, je la découpe en étapes, je demande du code, je teste dans le navigateur et je corrige ce qui ne va pas.</p>
+        </div>
+        <div class="c-code">
+<span class="m">// Exemple : une animation de révélation au scroll</span>
+<span class="k">const</span> observer = <span class="k">new</span> <span class="f">IntersectionObserver</span>((entries) =&gt; {
+  entries.<span class="f">forEach</span>((entry) =&gt; {
+    <span class="k">if</span> (entry.isIntersecting) entry.target.classList.<span class="f">add</span>(<span class="s">'is-visible'</span>);
+  });
+});
+document.<span class="f">querySelectorAll</span>(<span class="s">'.c-reveal'</span>).<span class="f">forEach</span>((el) =&gt; observer.<span class="f">observe</span>(el));
+        </div>
+        <div class="c-grid" style="margin-top:1.4rem">
+          <div class="c-card">
+            <h3>HTML / CSS</h3>
+            <p>
+              Mise en page responsive, animations subtiles et interfaces utilisateur soignées.
+              Je crée des designs qui s'adaptent parfaitement à tous les appareils.
+            </p>
+          </div>
+          <div class="c-card">
+            <h3>⚡ JavaScript</h3>
+            <p>
+              Interactions dynamiques, effets au scroll, compteurs animés et logique
+              côté client. J'apporte de l'interactivité là où cela améliore l'expérience utilisateur.
+            </p>
+          </div>
+          <div class="c-card">
+            <h3>🤖 Outils IA</h3>
+            <p>
+              utilisation d'assistants de code pour aller plus vite, avec une relecture humaine
+              systématique pour garantir la qualité, la sécurité et le maintien des bonnes pratiques.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== PORTFOLIO VISUEL ===== -->
+      <section class="c-section c-reveal" id="gallery">
+        <h2 class="c-title">portfolio.visuel</h2>
+        <p class="c-sub">Sélection de mes réalisations en design et code.</p>
+        <div class="c-grid-3">
+          <div class="c-card">
+            <div class="c-image-placeholder" style="height: 200px; background: var(--c-panel); border: 1px solid var(--c-line); border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+              <img src="images/Projets codeur/slide-controler.png" alt="Logo Slide Controller" style="max-width: 100%; max-height: 100%; object-fit: contain;">
+            </div>
+            <h3>Slide Controller</h3>
+            <p>Application mobile pour piloter les présentations PowerPoint depuis un téléphone.</p>
+            <a href="https://jbm-slide-controler.web.app/" class="c-tag" target="_blank" rel="noopener noreferrer">Télécharger</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== CONTACT ===== -->
+      <section class="c-section c-reveal" id="contact">
+        <h2 class="c-title">contact.sh</h2>
+        <p class="c-sub">Un projet, une idée, une question ? Écris-moi.</p>
+        <div class="c-contact">
+          <a href="tel:+22896213701">📞 00228 96213701</a>
+          <a href="mailto:jacquesamenouglo665@gmail.com">✉️ jacquesamenouglo665@gmail.com</a>
+          <a href="https://wa.me/22896213701" target="_blank" rel="noopener noreferrer">💬 WhatsApp · 00228 96213701</a>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="c-footer">
+      <p>© <span id="year"></span> AMENOUGLO Koffi Jacques — design & code.</p>
+    </footer>
+
+    <script src="coder.js"></script>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
